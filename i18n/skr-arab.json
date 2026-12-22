@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"contributors": "شراکت کرݨ آلے",
+	"contributors-desc": "صفحے دے مرکزی شراکت کرݨ آلیاں دا خلاصہ ݙیندی ہے",
+	"contributors-toolbox": "صفحہ شراکت کرݨ آلے",
+	"contributors-legend": "صفحے دے مرکزی شراکت کرݨ آلے لسٹ کرو",
+	"contributors-target": "عنوان:",
+	"contributors-submit": "ݙکھاؤ",
+	"contributors-subtitle": "$1 دے مرکزی شراکت کرݨ آلے",
+	"contributors-badtitle": "غلط عنوان۔",
+	"contributors-nosuchpage": "صفحہ $1 موجود کائنی۔",
+	"contributors-filterip": "IP پتے لُکاؤ",
+	"contributors-name": "ورتن آلا ناں",
+	"contributors-revisions": "نظرثانیاں دی ڳݨتری",
+	"contributors-first-edit": "پہلے سودھے دی تاریخ",
+	"contributors-last-edit": "آخری سودھے دی تاریخ",
+	"contributors-add-subpages": "ذیلی صفحے رلاؤ",
+	"apihelp-query+contributors-example-1": "مرکزی صفحے دے شراکت کرݨ آلے ݙکھاؤ",
+	"apihelp-query+contributors-param-titles": "صفحہ عنوان جیندے شراکت کرݨ آلیاں دی لسٹ گھنݨی ہے"
+}
